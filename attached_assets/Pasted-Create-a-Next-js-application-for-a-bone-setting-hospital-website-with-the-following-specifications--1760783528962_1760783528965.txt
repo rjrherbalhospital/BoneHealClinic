@@ -1,0 +1,44 @@
+Create a Next.js application for a bone setting hospital website with the following specifications:
+
+1. **Project Structure**:
+   - Utilize a clean and organized directory structure for components, pages, styles, and public assets.
+
+2. **Color Scheme**:
+   - Primary Color: #cc0000 (for headers, buttons, and important call-to-action elements).
+   - Secondary Color: #fdad14 (for highlights, hover effects, and secondary buttons).
+   
+3. **UI/UX Design**:
+   - Ensure the design is user-friendly and accessible.
+   - Use a simple, modern layout that emphasizes clarity and ease of navigation.
+   - Include clear sections for services offered, patient testimonials, and contact information.
+
+4. **Icons**:
+   - Integrate unique and clear icons relevant to the medical and bone setting field (e.g., bones, medical symbols, hospital building).
+   - Ensure icons are consistent in style and enhance the overall aesthetic of the website.
+
+5. **Homepage**:
+   - Feature a prominent hero section with a welcoming message and a call-to-action button (e.g., "Book an Appointment").
+   - Include a brief introduction to the hospital and its specialties.
+
+6. **Services Page**:
+   - List all services provided by the hospital with descriptions and relevant icons for each service.
+   - Include a section for frequently asked questions (FAQs).
+
+7. **Contact Page**:
+   - Include a contact form with fields for name, email, phone number, and message.
+   - Provide the hospital’s physical address, phone number, and operating hours.
+   - Integrate Google Maps for location visualization.
+
+8. **Responsive Design**:
+   - Ensure the website is fully responsive and functions well on both mobile and desktop devices.
+
+9. **SEO Optimization**:
+   - Implement basic SEO practices, including meta tags, alt text for images, and a sitemap.
+
+10. **Deployment**:
+    - Prepare the application for deployment on platforms such as Vercel or Netlify.
+
+11. **Documentation**:
+    - Include a README file with instructions on how to set up and run the application locally, along with any dependencies required.
+
+By following these specifications, the Next.js application will effectively serve as an informative and engaging platform for users seeking bone setting services.
